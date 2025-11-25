@@ -1,0 +1,39 @@
+body {
+	background-image: url(neige.jpg);
+	width: 850px;
+	margin: 200px auto;
+	padding: 500px;
+}
+h1 {
+	font-family:"Lato", sans-serif;
+}
+
+h2 {
+	font-family:"Lato", sans-serif;
+}
+
+p {
+	font-family: "Lato", sans-serif;
+}
+a {
+	color: black;
+}
+div {
+	font size: 10px;
+	background-color: rgba( 0, 0, 0, 0.2);
+	background-size: 200%;
+	border-radius: 20px;
+	padding: 5px 10px;
+}
+
+.caroline {
+	width: 20px;
+	size
+}
+
+.pub {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	border-image: 20px;
+}
